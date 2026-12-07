@@ -1,0 +1,36 @@
+{
+    "model": "Elastic Net",
+    "input_file": "/Users/mathiasbach/gitlab-projects/eap_self/processed/master_panel.parquet",
+    "predictors": [
+        "me",
+        "be_me",
+        "ope_be",
+        "at_gr1"
+    ],
+    "target": "ret_exc_lead1m",
+    "l1_ratio": 0.5,
+    "best_alpha": 2.490236113180045e-07,
+    "validation_mse": 0.03403034986962073,
+    "training_observations": 877302,
+    "validation_observations": 302036,
+    "test_observations": 2337564,
+    "training_start": "1970-01-30 00:00:00",
+    "training_end": "1985-12-31 00:00:00",
+    "validation_start": "1986-01-31 00:00:00",
+    "validation_end": "1989-12-29 00:00:00",
+    "test_start": "1990-01-31 00:00:00",
+    "test_end": "2025-11-28 00:00:00",
+    "missing_fractions": {
+        "me": 0.0,
+        "be_me": 0.10521959383571108,
+        "ope_be": 0.23059783866596226,
+        "at_gr1": 0.1125029926907261
+    },
+    "coefficients": {
+        "me": -0.005397697998453162,
+        "be_me": 0.02085285734407724,
+        "ope_be": 0.01658656506659244,
+        "at_gr1": -0.0054264534511701415
+    },
+    "intercept": 0.0059968712247036515
+}

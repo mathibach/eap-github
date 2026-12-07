@@ -1,0 +1,74 @@
+[
+    {
+        "model":"Neural Network",
+        "predictor":"me",
+        "mean_marginal_association":0.0000000116,
+        "standard_error":0.0000000027,
+        "t_statistic":4.2097744754,
+        "p_value":0.0000255626,
+        "months":431
+    },
+    {
+        "model":"Neural Network",
+        "predictor":"be_me",
+        "mean_marginal_association":0.0028429234,
+        "standard_error":0.0002186752,
+        "t_statistic":13.0006647016,
+        "p_value":1.212845024e-38,
+        "months":431
+    },
+    {
+        "model":"Neural Network",
+        "predictor":"ope_be",
+        "mean_marginal_association":0.0000270521,
+        "standard_error":0.0000037916,
+        "t_statistic":7.1348008914,
+        "p_value":0.0,
+        "months":431
+    },
+    {
+        "model":"Neural Network",
+        "predictor":"at_gr1",
+        "mean_marginal_association":-0.0000140853,
+        "standard_error":0.000004549,
+        "t_statistic":-3.0963594253,
+        "p_value":0.0019591273,
+        "months":431
+    },
+    {
+        "model":"Elastic Net",
+        "predictor":"me",
+        "mean_marginal_association":-0.000000018,
+        "standard_error":0.0000000026,
+        "t_statistic":-6.8023604304,
+        "p_value":0.0,
+        "months":431
+    },
+    {
+        "model":"Elastic Net",
+        "predictor":"be_me",
+        "mean_marginal_association":0.0027433086,
+        "standard_error":0.0002121706,
+        "t_statistic":12.9297280395,
+        "p_value":3.058989702e-38,
+        "months":431
+    },
+    {
+        "model":"Elastic Net",
+        "predictor":"ope_be",
+        "mean_marginal_association":0.0001603001,
+        "standard_error":0.0000183669,
+        "t_statistic":8.7276691463,
+        "p_value":2.599748677e-18,
+        "months":431
+    },
+    {
+        "model":"Elastic Net",
+        "predictor":"at_gr1",
+        "mean_marginal_association":-0.0001145774,
+        "standard_error":0.0000217678,
+        "t_statistic":-5.2636144442,
+        "p_value":0.0000001413,
+        "months":431
+    }
+]
